@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პაემანზე წამოხვალ? 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card" id="card">
+        <!-- 1. პირველი ნაბიჯი: კითხვა -->
+        <div id="step-1" class="step active">
+            <img src="cat1.gif" alt="Cute Cat" class="gif">
+            <h2>წამოხვალ ჩემთან ერთად პაემანზე? 🥺</h2>
+            <div class="btn-group">
+                <button id="yes-btn" onclick="nextStep(2)">კი, რა თქმა უნდა! 💖</button>
+                <button id="no-btn">არა 🙈</button>
+            </div>
+        </div>
+
+        <!-- 2. მეორე ნაბიჯი: დროის არჩევა -->
+        <div id="step-2" class="step">
+            <h2>🎉 როდის ვხვდებით?</h2>
+            <div class="input-group">
+                <label>აირჩიე თარიღი:</label>
+                <input type="date" id="date-input">
+            </div>
+            <div class="input-group">
+                <label>აირჩიე დრო:</label>
+                <input type="time" id="time-input">
+            </div>
+            <button onclick="goToActivities()">შემდეგი ✨</button>
+        </div>
+
+        <!-- 3. მესამე ნაბიჯი: აქტივობის არჩევა -->
+        <div id="step-3" class="step">
+            <h2>რას ვაკეთებთ? 🍦🍿</h2>
+            <div class="activities-grid">
+                <button class="act-btn" onclick="selectActivity('ყავა & ნამცხვარი ☕')">ყავა & ნამცხვარი ☕</button>
+                <button class="act-btn" onclick="selectActivity('გასეირნება პარკში 🌳')">გასეირნება პარკში 🌳</button>
+                <button class="act-btn" onclick="selectActivity('კინო & პოპკორნი 🍿')">კინო & პოპკორნი 🍿</button>
+                <button class="act-btn" onclick="selectActivity('არკადული თამაშები 🎮')">არკადული თამაშები 🎮</button>
+            </div>
+        </div>
+
+        <!-- 4. მეოთხე ნაბიჯი: ფინალი -->
+        <div id="step-4" class="step">
+            <img src="cat2.gif" alt="Happy Cat" class="gif">
+            <h2>შევთანხმდით! 🙌✨</h2>
+            <div class="summary-box">
+                <p id="summary-date">📅 თარიღი: </p>
+                <p id="summary-time">⏰ დრო: </p>
+                <p id="summary-activity">🎯 გეგმა: </p>
+            </div>
+            <p class="footer-text">დაიმახსოვრე, გადაფიქრება აღარ შეიძლება! 😉</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
